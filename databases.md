@@ -101,37 +101,37 @@ Future improvements could include a secure process for assigning legacy records 
 
 The first account displays its own inventory records.
 
-![First User Inventory](screenshots/test-1-user-inventory.webp)
+![First User Inventory](test-1-user-inventory.webp.png)
 
 ### Test 2 - Second User Inventory
 
 The second account displays a separate set of inventory records.
 
-![Second User Inventory](screenshots/test-2-user-inventory.webp)
+![Second User Inventory](test-2-user-inventory.webp.png)
 
 ### Test 3 - User Inventory Verification
 
 Returning to the first account confirms that its inventory records remain separate.
 
-![User Inventory Verification](screenshots/test-3-user-inventory.webp)
+![User Inventory Verification](test-3-user-inventory.webp.png)
 
 ### Test 4 - Database Migration
 
 The database was successfully upgraded to version 2 while preserving previous inventory records in the legacy table.
 
-![Database Migration](screenshots/test-4-database-migration.webp)
+![Database Migration](test-4-database-migration.webp.png)
 
 ### Test 5 - Database Structure
 
 The database verification confirms foreign key relationships, indexing, validation constraints, and no foreign key violations.
 
-![Database Structure](screenshots/test-5-database-structure.webp)
+![Database Structure](test-5-database-structure.webp.png)
 
 ### Test 6 - Database Constraints
 
 Testing confirms that negative quantities, invalid user IDs, and empty item names are rejected by the database.
 
-![Database Constraints](screenshots/test-6-database-constraint.webp)
+![Database Constraints](test-6-database-constraint.webp.png)
 
 
 
