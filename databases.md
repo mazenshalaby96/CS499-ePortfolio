@@ -98,9 +98,15 @@ Future improvements could include a secure process for assigning legacy records 
 
 Database testing screenshots will be added to demonstrate user-specific inventory management, database migration, database structure, and constraint validation.
 
+
 ## Source Code
 
-Links to the original and enhanced source code will be added after the files are prepared for public sharing.
+The downloadable archive contains the original and enhanced versions of the Inventory Management Application for the Databases category.
+
+[Download Original and Enhanced Source Code (ZIP)](databases-artifacts.zip)
+
+These files demonstrate database migration, foreign key relationships, user-specific inventory operations, indexing, database constraints, and improved data security.
+
 
 ---
 
