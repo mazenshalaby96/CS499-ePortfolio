@@ -74,9 +74,15 @@ The instructor confirmed that all milestone requirements were met. No specific c
 
 Although the enhancements worked during manual testing, automated testing would help improve application reliability. Future improvements could also include database-level filtering, pagination, and performance benchmarking using larger inventory datasets.
 
+
 ## Source Code
 
-Links to the original and enhanced source code will be added after the files are prepared for public sharing.
+The downloadable archive contains the original and enhanced versions of the Inventory Management Application for the Algorithms and Data Structures category.
+
+[Download Original and Enhanced Source Code (ZIP)](algorithms-artifacts.zip)
+
+These files demonstrate the implementation of searching, filtering, sorting, structured inventory collections, and conditional quantity updates.
+
 
 ---
 
