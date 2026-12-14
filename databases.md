@@ -134,14 +134,21 @@ Testing confirms that negative quantities, invalid user IDs, and empty item name
 ![Database Constraints](test-6-database-constraint.webp.png)
 
 
-
 ## Source Code
 
-The downloadable archive contains the original and enhanced versions of the Inventory Management Application for the Databases category.
+The following links provide access to the original and enhanced versions of the Inventory Management Application for the Databases category.
+
+### Browse Source Code
+
+- [Original Java Source Code](https://github.com/mazenshalaby96/CS499-ePortfolio/tree/main/source-code/databases/original)
+- [Enhanced Java Source Code](https://github.com/mazenshalaby96/CS499-ePortfolio/tree/main/source-code/databases/enhanced)
+
+### Download Complete Projects
 
 [Download Original and Enhanced Source Code (ZIP)](databases-artifacts.zip)
 
 These files demonstrate database migration, foreign key relationships, user-specific inventory operations, indexing, database constraints, and improved data security.
+
 
 
 ---
