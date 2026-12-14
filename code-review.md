@@ -36,11 +36,18 @@ This code review examines the original Inventory Management Application and iden
 - Database migration
 - Data integrity and validation
 
+
 ## Code Review Video
 
-The recorded presentation explains the original application functionality, identified weaknesses, and proposed enhancements.
+The recorded presentation explains the original application functionality, identified weaknesses, and proposed enhancements across all three categories of computer science.
 
-Video link will be added after uploading the recording.
+- Presenter: Mazen Shalaby
+- Duration: 36 minutes and 6 seconds
+
+[![Watch the Code Review Video](https://img.youtube.com/vi/J5xO6mlLqUE/0.jpg)](https://youtu.be/J5xO6mlLqUE)
+
+[Watch the Full Code Review on YouTube](https://youtu.be/J5xO6mlLqUE)
+
 
 ---
 
