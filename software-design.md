@@ -65,9 +65,15 @@ At this milestone, database migration, user-specific inventory records, and quan
 
 Automated testing, legacy password migration, and Android activity lifecycle management remain areas for future development.
 
+
 ## Source Code
 
-Links to the original and enhanced source code will be added after the files are prepared for public sharing.
+The downloadable archive contains the original and enhanced versions of the Inventory Management Application for the Software Design and Engineering category.
+
+[Download Original and Enhanced Source Code (ZIP)](software-design-artifacts.zip)
+
+The original source code is preserved for comparison, with a private phone number replaced by an example number for public sharing.
+
 
 ---
 
