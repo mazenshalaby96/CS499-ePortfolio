@@ -44,9 +44,10 @@ The recorded presentation explains the original application functionality, ident
 - Presenter: Mazen Shalaby
 - Duration: 36 minutes and 6 seconds
 
-[![Watch the Code Review Video](https://img.youtube.com/vi/J5xO6mlLqUE/0.jpg)](https://youtu.be/J5xO6mlLqUE)
+[![Watch the Code Review Video](https://img.youtube.com/vi/J5xO6mILqUE/0.jpg)](https://www.youtube.com/watch?v=J5xO6mILqUE)
 
-[Watch the Full Code Review on YouTube](https://youtu.be/J5xO6mlLqUE)
+[Watch the Full Code Review on YouTube](https://www.youtube.com/watch?v=J5xO6mILqUE)
+
 
 
 ---
