@@ -94,9 +94,45 @@ Although the migration preserves previous inventory records, legacy records rema
 
 Future improvements could include a secure process for assigning legacy records to authorized users, automated database testing, and query performance benchmarking.
 
+
 ## Testing Screenshots
 
-Database testing screenshots will be added to demonstrate user-specific inventory management, database migration, database structure, and constraint validation.
+### Test 1 - First User Inventory
+
+The first account displays its own inventory records.
+
+![First User Inventory](screenshots/test-1-user-inventory.webp)
+
+### Test 2 - Second User Inventory
+
+The second account displays a separate set of inventory records.
+
+![Second User Inventory](screenshots/test-2-user-inventory.webp)
+
+### Test 3 - User Inventory Verification
+
+Returning to the first account confirms that its inventory records remain separate.
+
+![User Inventory Verification](screenshots/test-3-user-inventory.webp)
+
+### Test 4 - Database Migration
+
+The database was successfully upgraded to version 2 while preserving previous inventory records in the legacy table.
+
+![Database Migration](screenshots/test-4-database-migration.webp)
+
+### Test 5 - Database Structure
+
+The database verification confirms foreign key relationships, indexing, validation constraints, and no foreign key violations.
+
+![Database Structure](screenshots/test-5-database-structure.webp)
+
+### Test 6 - Database Constraints
+
+Testing confirms that negative quantities, invalid user IDs, and empty item names are rejected by the database.
+
+![Database Constraints](screenshots/test-6-database-constraint.webp)
+
 
 
 ## Source Code
